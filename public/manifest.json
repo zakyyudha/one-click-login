@@ -1,0 +1,39 @@
+{
+  "manifest_version": 3,
+  "name": "One-Click Login",
+  "version": "1.0.0",
+  "description": "Automate MyTENS login flow with environment switching between staging and production",
+  "author": "MyTENS Development Team",
+
+  "permissions": ["storage", "cookies", "activeTab"],
+
+  "host_permissions": [
+    "https://api.mytens.id/*",
+    "https://api-staging.mytens.id/*",
+    "https://newgobeyond-staging.mytens.co.id/*",
+    "https://newgobeyond.mytens.co.id/*"
+  ],
+
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "One-Click Login",
+    "default_icon": {
+      "128": "icons/icon128.png"
+    }
+  },
+
+  "options_page": "config.html",
+
+  "icons": {
+    "128": "icons/icon128.png"
+  },
+
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'"
+  }
+}
