@@ -37,6 +37,7 @@ pnpm-lock.yaml
 # Build output
 dist/
 build/
+release/
 
 # Extension package
 *.zip

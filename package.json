@@ -2,6 +2,16 @@
   "name": "one-click-login",
   "version": "1.0.0",
   "description": "Chrome extension for automated login flow with environment switching",
+  "author": "zakyyudha",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zakyyudha/one-click-login.git"
+  },
+  "homepage": "https://github.com/zakyyudha/one-click-login",
+  "bugs": {
+    "url": "https://github.com/zakyyudha/one-click-login/issues"
+  },
   "type": "module",
   "scripts": {
     "dev": "vite build --watch --mode development",
@@ -13,7 +23,8 @@
     "lint": "eslint .",
     "lint:fix": "eslint --fix .",
     "check": "npm run format:check && npm run lint",
-    "check:fix": "npm run format && npm run lint:fix"
+    "check:fix": "npm run format && npm run lint:fix",
+    "release": "bash scripts/release.sh"
   },
   "dependencies": {
     "react": "^18.3.1",

@@ -1,6 +1,12 @@
 # One-Click Login Chrome Extension
 
+[![GitHub](https://img.shields.io/badge/source-GitHub-181717?logo=github)](https://github.com/zakyyudha/one-click-login)
+[![Release](https://img.shields.io/github/v/release/zakyyudha/one-click-login)](https://github.com/zakyyudha/one-click-login/releases)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
 Automate the login flow for MyTENS applications with environment switching between staging and production.
+
+**Source**: [https://github.com/zakyyudha/one-click-login](https://github.com/zakyyudha/one-click-login)
 
 ## Features
 
@@ -17,7 +23,7 @@ Automate the login flow for MyTENS applications with environment switching betwe
 1. **Clone the repository**
 
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/zakyyudha/one-click-login.git
    cd one-click-login
    ```
 
